@@ -1,0 +1,3 @@
+Welcome to the Programming-With-Python wiki!
+
+Here I have solved some of the questions that randomly poped up in my mind or those which I came across in some or the other books but not the questions which are there in competitive programming sites. Everyvisitor can contribute to this by adding their questions or solutions or by even improving my code. And a lot of thanks to those who came to contribute here. 
